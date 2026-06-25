@@ -1,0 +1,6 @@
+{
+  "name": "Outing Obsession Tour and Travels",
+  "description": "Tour and travel agency website for Jammu & Kashmir and Ladakh travel packages, with booking enquiries and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

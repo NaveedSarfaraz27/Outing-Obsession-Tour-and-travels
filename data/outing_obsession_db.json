@@ -1,0 +1,644 @@
+{
+  "packages": [
+    {
+      "id": "pkg-1",
+      "slug": "kashmir-paradise-tour",
+      "title": "Kashmir Paradise Tour",
+      "category": "Honeymoon",
+      "duration": "6 Days / 5 Nights",
+      "price": 18500,
+      "highlight": "Srinagar Houseboat, Shalimar Bagh, Betaab Valley, Pahalgam & Gulmarg Gondola.",
+      "overview": "A perfect introduction to Kashmir's timeless charm. This package covers Srinagar's historic Mughal Gardens, the sprawling saffron fields of Pampore, the breathtaking Betaab Valley in Pahalgam, and the absolute alpine winter-wonderland of Gulmarg.",
+      "best_time": "April to October (Pleasant weather) or December to February (Snow season)",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2–8 Pax",
+      "image_url": "",
+      "offer": "15% OFF",
+      "created_at": "2026-06-24T08:58:26.697Z",
+      "updated_at": "2026-06-24T08:58:26.698Z"
+    },
+    {
+      "id": "pkg-2",
+      "slug": "ladakh-high-passes-tour",
+      "title": "Ladakh High Passes Adventure",
+      "category": "Adventure",
+      "duration": "8 Days / 7 Nights",
+      "price": 29500,
+      "highlight": "Khardung La Pass (17,582ft), Nubra sand dunes, double-humped camels & beautiful Pangong Lake.",
+      "overview": "An unforgettable journey through the land of high passes, ancient Tibetan Buddhist monasteries, and colorful high-altitude deserts of Ladakh. Spend nights in deluxe tents right next to the crystal blue Pangong Lake.",
+      "best_time": "June to September (High mountain road passes clear)",
+      "pickup_point": "Kushok Bakula Rimpochee Airport, Leh (IXL)",
+      "group_size": "4–12 Pax",
+      "image_url": "",
+      "offer": "BEST SELLER",
+      "created_at": "2026-06-24T08:58:26.698Z",
+      "updated_at": "2026-06-24T08:58:26.698Z"
+    },
+    {
+      "id": "pkg-3",
+      "slug": "gulmarg-snow-escape",
+      "title": "Gulmarg Snow Escape & Ski Tour",
+      "category": "Adventure",
+      "duration": "4 Days / 3 Nights",
+      "price": 15999,
+      "highlight": "Carve through pristine powder on skis or enjoy fireside wood cabins in India's skiing capital.",
+      "overview": "A thrill-seeker's alpine dream. Suitable for beginners hoping to take introductory skiing tutorials or winter enthusiasts wanting carpets of pure Himalayan snow with snowchains rides.",
+      "best_time": "December to March (Excellent thick snow cover)",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2–6 Pax",
+      "image_url": "",
+      "offer": "SNOW DEAL",
+      "created_at": "2026-06-24T08:58:26.698Z",
+      "updated_at": "2026-06-24T08:58:26.698Z"
+    },
+    {
+      "id": "pkg-4",
+      "slug": "sonmarg-doodhpathri-getaway",
+      "title": "Sonmarg & Doodhpathri Offbeat Getaway",
+      "category": "Family",
+      "duration": "5 Days / 4 Nights",
+      "price": 14500,
+      "highlight": "High meadows of Sonmarg golden valley & untouched pine forests of Doodhpathri river streams.",
+      "overview": "Escape the typical crowded paths. Experience nature's purity in Sonmarg (the Meadow of Gold) alongside quiet hiking in Doodhpathri (the Meadow of Milk) where streams run over pure pebbles.",
+      "best_time": "May to September (Lush green landscapes)",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2–8 Pax",
+      "image_url": "",
+      "offer": "OFFBEAT DEAL",
+      "created_at": "2026-06-24T08:58:26.698Z",
+      "updated_at": "2026-06-24T08:58:26.698Z"
+    },
+    {
+      "id": "pkg-5",
+      "slug": "amarnath-yatra-holy-assist",
+      "title": "Amarnath Yatra Holy Assist",
+      "category": "Pilgrimage",
+      "duration": "5 Days / 4 Nights",
+      "price": 22000,
+      "highlight": "Full permit coordination, premium medical counselling, secure transports via Baltal or Pahalgam.",
+      "overview": "A highly specialized assistance tour package facilitating secure journey to Lord Shiva's holy ice stalagmite Cave in Amarnath. Our package handles permits, camp bookings, and pickup/drop transits smoothly.",
+      "best_time": "July to August (Official annual government safety window)",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2–10 Pax",
+      "image_url": "",
+      "offer": "HOLY PASS",
+      "created_at": "2026-06-24T08:58:26.698Z",
+      "updated_at": "2026-06-24T08:58:26.698Z"
+    },
+    {
+      "id": "pkg-6",
+      "slug": "kashmir-honeymoon-special",
+      "title": "Ultimate Kashmir Romantic Honeymoon",
+      "category": "Honeymoon",
+      "duration": "7 Days / 6 Nights",
+      "price": 24900,
+      "highlight": "Romantic houseboat on Dal Lake, flower greetings, candlelight dinner & couple-friendly chauffeurs.",
+      "overview": "Celebrate love in the heart of Jammu & Kashmir. Explore Srinagar's vintage gardens, go horse-riding in Pahalgam's miniature Switzerland, and stay in premium hill resorts with complete family-friendly privacy.",
+      "best_time": "All year round (Summer gardens or cozy snow peaks)",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2 Pax (Private Coupe)",
+      "image_url": "",
+      "offer": "ROMANCE EXTRA",
+      "created_at": "2026-06-24T08:58:26.698Z",
+      "updated_at": "2026-06-24T08:58:26.698Z"
+    },
+    {
+      "title": "vg",
+      "slug": "vg",
+      "category": "group",
+      "duration": "5 Days / 4 Nights",
+      "price": 15000,
+      "highlight": "vh",
+      "overview": "bhn ",
+      "best_time": "April to October",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2–8 Pax",
+      "image_url": "",
+      "offer": "limited deal 15% off",
+      "itinerary": [],
+      "inclusions": [],
+      "exclusions": [],
+      "id": "925d21af-6676-4091-8eb2-07b1eba70f5b",
+      "created_at": "2026-06-24T11:21:45.383Z",
+      "updated_at": "2026-06-24T11:21:45.383Z"
+    },
+    {
+      "title": "vg",
+      "slug": "vg",
+      "category": "group",
+      "duration": "5 Days / 4 Nights",
+      "price": 15000,
+      "highlight": "vh",
+      "overview": "bhn ",
+      "best_time": "April to October",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2–8 Pax",
+      "image_url": "",
+      "offer": "limited deal 15% off",
+      "itinerary": [],
+      "inclusions": [],
+      "exclusions": [],
+      "id": "b5c8b932-cbb2-456f-ae77-99946f0bdcb0",
+      "created_at": "2026-06-24T11:21:47.411Z",
+      "updated_at": "2026-06-24T11:21:47.411Z"
+    },
+    {
+      "title": "vg",
+      "slug": "vg",
+      "category": "Family",
+      "duration": "5 Days / 4 Nights",
+      "price": 15000,
+      "highlight": " vvg",
+      "overview": "vg",
+      "best_time": "April to October",
+      "pickup_point": "Srinagar International Airport (SXR)",
+      "group_size": "2–8 Pax",
+      "image_url": "",
+      "offer": "limited deal 15% off",
+      "itinerary": [],
+      "inclusions": [],
+      "exclusions": [],
+      "id": "7ece493b-5f1b-4ae4-8600-41c20ea3450b",
+      "created_at": "2026-06-24T11:23:37.127Z",
+      "updated_at": "2026-06-24T11:23:37.127Z"
+    },
+    {
+      "title": "Test Resiliency",
+      "slug": "test-resiliency-1782300685250",
+      "category": "Adventure",
+      "duration": "5 Days",
+      "price": 10000,
+      "highlight": "Test highlight",
+      "overview": "Test overview",
+      "best_time": "Test best time",
+      "pickup_point": "Test pickup",
+      "group_size": "Test group size",
+      "image_url": "",
+      "offer": "10% OFF",
+      "itinerary": [],
+      "inclusions": [],
+      "exclusions": [],
+      "id": "4b9c4b4c-7ee8-4ab3-b2cc-d469db581a08",
+      "created_at": "2026-06-24T11:31:25.251Z",
+      "updated_at": "2026-06-24T11:31:25.251Z"
+    }
+  ],
+  "itinerary_days": [
+    {
+      "id": "iti-1-1",
+      "package_id": "pkg-1",
+      "day_number": 1,
+      "title": "Srinagar Arrival & Dal Lake Houseboat Stay",
+      "description": "Warm reception and private transfer to a carved cedarwood houseboat on Dal Lake. Enjoy a peaceful Shikara ride at sunset."
+    },
+    {
+      "id": "iti-1-2",
+      "package_id": "pkg-1",
+      "day_number": 2,
+      "title": "Srinagar Mughal Gardens & Sights",
+      "description": "Visit the spectacular Shalimar Bagh, Nishat Bagh, and Chashme Shahi built by Mughal emperors. Explore local markets."
+    },
+    {
+      "id": "iti-1-3",
+      "package_id": "pkg-1",
+      "day_number": 3,
+      "title": "Srinagar to Pahalgam (Valley of Shepherds)",
+      "description": "Drive past lush saffron fields at Pampore alongside the Lidder River. Check-in to your riverside hotel in Pahalgam."
+    },
+    {
+      "id": "iti-1-4",
+      "package_id": "pkg-1",
+      "day_number": 4,
+      "title": "Pahalgam Alpine Sightseeing",
+      "description": "Take a local shuttle to explore Aru Valley, scenic Betaab Valley, and Chandanwari. Cozy campfire night."
+    },
+    {
+      "id": "iti-1-5",
+      "package_id": "pkg-1",
+      "day_number": 5,
+      "title": "Gulmarg Gondola Mountain Experience",
+      "description": "Transit to Gulmarg. Experience the world's second-highest cable car (Gondola) ride to Apharwat peak. Return to Srinagar hotel."
+    },
+    {
+      "id": "iti-1-6",
+      "package_id": "pkg-1",
+      "day_number": 6,
+      "title": "Departure from Srinagar Airport",
+      "description": "Leisure morning for shopping of Kashmiri Pashminas, saffron, and walnuts. drop-off at Srinagar International Airport."
+    },
+    {
+      "id": "iti-2-1",
+      "package_id": "pkg-2",
+      "day_number": 1,
+      "title": "Arrival in Leh & Full Day Rest",
+      "description": "Arrive at Leh Airport (11,500ft). Full day complete rest in hotel to let your lungs acclimatize to high altitudes. Keep hydrated."
+    },
+    {
+      "id": "iti-2-2",
+      "package_id": "pkg-2",
+      "day_number": 2,
+      "title": "Leh Local Sightseeing & Confluence",
+      "description": "Visit the Shanti Stupa, historic Leh Palace, Hall of Fame, and watch the magnetic gravity hill or the Sangam river confluence."
+    },
+    {
+      "id": "iti-2-3",
+      "package_id": "pkg-2",
+      "day_number": 3,
+      "title": "Leh to Nubra Valley via Khardung La Pass",
+      "description": "Traverse high Khardung La Pass (17,582ft). Descend into Nubra Valley and check out white sand dunes with double-humped camel rides."
+    },
+    {
+      "id": "iti-2-4",
+      "package_id": "pkg-2",
+      "day_number": 4,
+      "title": "Turtuk Border Village Day Trip",
+      "description": "Explore Turtuk, a high Pakistani-culture village opened to tourists in 2010. Unique stone structures and apricot farms."
+    },
+    {
+      "id": "iti-2-5",
+      "package_id": "pkg-2",
+      "day_number": 5,
+      "title": "Nubra to Pangong Tso Lake",
+      "description": "Drive along the Shyok river to Pangong Lake (13,940ft) spanning India and Tibet. Overnight check-in in luxury lakeside tents."
+    },
+    {
+      "id": "iti-2-6",
+      "package_id": "pkg-2",
+      "day_number": 6,
+      "title": "Pangong Lake to Leh via Chang La",
+      "description": "Witness sunrise over the sparkling blue lake. Drive back to Leh via the steep Chang La Pass (17,590ft). Night in Leh."
+    },
+    {
+      "id": "iti-2-7",
+      "package_id": "pkg-2",
+      "day_number": 7,
+      "title": "Sham Valley Monasteries",
+      "description": "Excursion to Alchi and Likir monasteries, observing centuries-old Buddhist murals. Final souvenir shopping in Leh bazaar."
+    },
+    {
+      "id": "iti-2-8",
+      "package_id": "pkg-2",
+      "day_number": 8,
+      "title": "Leh Airport Departure",
+      "description": "Early morning check-out and drop off at Leh Airport for flight back."
+    },
+    {
+      "id": "iti-3-1",
+      "package_id": "pkg-3",
+      "day_number": 1,
+      "title": "Srinagar to Gulmarg Snowy Drive",
+      "description": "Drive through alpine fir forests with snowchains to Gulmarg. Welcome drink by a wooden fireplace."
+    },
+    {
+      "id": "iti-3-2",
+      "package_id": "pkg-3",
+      "day_number": 2,
+      "title": "Gulmarg Gondola & Ski Lesson",
+      "description": "Ride the epic Gondola. Spend the afternoon taking professional skiing/snowboarding lessons on beginner slopes."
+    },
+    {
+      "id": "iti-3-3",
+      "package_id": "pkg-3",
+      "day_number": 3,
+      "title": "Khilanmarg Snow trek or Snowmobile Rides",
+      "description": "Take high snow trekking or ride thrilling snowmobiles on slopes. Taste hot Kashmiri Kahwa tea on snow stalls."
+    },
+    {
+      "id": "iti-3-4",
+      "package_id": "pkg-3",
+      "day_number": 4,
+      "title": "Return to Srinagar Airport",
+      "description": "Morning scenic drive back to Srinagar Airport for departure."
+    },
+    {
+      "id": "iti-4-1",
+      "package_id": "pkg-4",
+      "day_number": 1,
+      "title": "Srinagar Arrival & Shikara Sunset",
+      "description": "Airport pickup and Srinagar hotel check-in. Evening peaceful ride in standard wooden Shikara boats on Dal Lake."
+    },
+    {
+      "id": "iti-4-2",
+      "package_id": "pkg-4",
+      "day_number": 2,
+      "title": "Sonmarg Meandering Meadow excursion",
+      "description": "Drive to Sonmarg (Meadow of Gold). Trek/pony ride to the snowy Thajiwas Glacier. Return to Srinagar for night."
+    },
+    {
+      "id": "iti-4-3",
+      "package_id": "pkg-4",
+      "day_number": 3,
+      "title": "Doodhpathri Pure Streams hiking",
+      "description": "Day trip to Doodhpathri. Climb rolling green mounds, splash in ice-cold frothy streams, sit by Lidder tributaries."
+    },
+    {
+      "id": "iti-4-4",
+      "package_id": "pkg-4",
+      "day_number": 4,
+      "title": "Yousmarg Secret Trekking Paths",
+      "description": "Drive to Yousmarg, hike dense pine forests, explore the banks of the blue Nilnag lake, capture snowcap summits."
+    },
+    {
+      "id": "iti-4-5",
+      "package_id": "pkg-4",
+      "day_number": 5,
+      "title": "Srinagar Airport Departure",
+      "description": "Pack Kashmiri walnut wooden crafts and spices, and check in at the airport."
+    },
+    {
+      "id": "iti-5-1",
+      "package_id": "pkg-5",
+      "day_number": 1,
+      "title": "Srinagar to Baltal Yatra Camps",
+      "description": "Arrive in Srinagar, immediate secure transfer to Baltal Yatra base camp. Safety instructions and medical verification briefing."
+    },
+    {
+      "id": "iti-5-2",
+      "package_id": "pkg-5",
+      "day_number": 2,
+      "title": "Darshan Day - Holy Cave Ascent",
+      "description": "Ascend to Amarnath Cave (via Baltal trek or Neelgrath helipad). Complete Lord Shiva ice Lingam Darshan, descend back to Baltal."
+    },
+    {
+      "id": "iti-5-3",
+      "package_id": "pkg-5",
+      "day_number": 3,
+      "title": "Baltal to Srinagar Houseboat Shift",
+      "description": "Drive back from Baltal. Check-in to a luxury Dal Lake houseboat, enjoying hot traditional local cuisine."
+    },
+    {
+      "id": "iti-5-4",
+      "package_id": "pkg-5",
+      "day_number": 4,
+      "title": "Shankaracharya Hilltop Temple tour",
+      "description": "Visit the high-altitude Shankaracharya stone temple overlooking Dal Lake, then walk the quiet Mughal lawns."
+    },
+    {
+      "id": "iti-5-5",
+      "package_id": "pkg-5",
+      "day_number": 5,
+      "title": "Srinagar Airport Dropoff",
+      "description": "Secure dropoff at airport checkpoint."
+    },
+    {
+      "id": "iti-6-1",
+      "package_id": "pkg-6",
+      "day_number": 1,
+      "title": "Srinagar Houseboat Floral Welcome",
+      "description": "Arrive in Srinagar. Floral-decorated premium premium houseboat check-in. Candlelit dinner on Dal Lake water deck."
+    },
+    {
+      "id": "iti-6-2",
+      "package_id": "pkg-6",
+      "day_number": 2,
+      "title": "Srinagar to Pahalgam Riversides",
+      "description": "Transit to Pahalgam, checking in at a luxury honeymoon resort on the banks of Lidder river."
+    },
+    {
+      "id": "iti-6-3",
+      "package_id": "pkg-6",
+      "day_number": 3,
+      "title": "Pahalgam Pony ride - Mini Switzerland",
+      "description": "Take a romantic horse/pony trek to Baisaran Valley meadows surrounded by tall pine trees. Relax by mountain paths."
+    },
+    {
+      "id": "iti-6-4",
+      "package_id": "pkg-6",
+      "day_number": 4,
+      "title": "Gulmarg Mountain Gondola Heights",
+      "description": "Drive to Gulmarg, ride the highest Gondola together, capture scenic photos on snowcaps."
+    },
+    {
+      "id": "iti-6-5",
+      "package_id": "pkg-6",
+      "day_number": 5,
+      "title": "Sno-sledging & Return to Srinagar",
+      "description": "Enjoy snowman building or couple snow-sled rides in Gulmarg before returning to Srinagar."
+    },
+    {
+      "id": "iti-6-6",
+      "package_id": "pkg-6",
+      "day_number": 6,
+      "title": "Pari Mahal View Sunset & Bazaar",
+      "description": "Panoramic sunset look from Pari Mahal terrace, then secure shopping for pashminas and Kashmiri carpet gifts."
+    },
+    {
+      "id": "iti-6-7",
+      "package_id": "pkg-6",
+      "day_number": 7,
+      "title": "Airport Dropoff",
+      "description": "Airport transit for departure."
+    }
+  ],
+  "inclusions": [
+    {
+      "id": "inc-1-1",
+      "package_id": "pkg-1",
+      "text": "5 Nights double-sharing accommodation (1 Night Houseboat, 4 Nights Hotel)"
+    },
+    {
+      "id": "inc-1-2",
+      "package_id": "pkg-1",
+      "text": "Daily buffet Breakfast & Dinner at all hotels (Modified American Plan)"
+    },
+    {
+      "id": "inc-1-3",
+      "package_id": "pkg-1",
+      "text": "Srinagar Airport pick-up and drop-off in clean private Sedan (Etios/Dezire)"
+    },
+    {
+      "id": "inc-1-4",
+      "package_id": "pkg-1",
+      "text": "1-Hour complimentary sunset Shikara ride on Dal Lake"
+    },
+    {
+      "id": "inc-1-5",
+      "package_id": "pkg-1",
+      "text": "Driver allowances, toll/parking charges, fuel, and municipal entry levies"
+    },
+    {
+      "id": "inc-2-1",
+      "package_id": "pkg-2",
+      "text": "7 Nights deluxe stays (5 Nights Leh, 1 Night Nubra, 1 Night Pangong Lake Camps)"
+    },
+    {
+      "id": "inc-2-2",
+      "package_id": "pkg-2",
+      "text": "Daily fresh breakfast & warm dinner served at all hotels/camps"
+    },
+    {
+      "id": "inc-2-3",
+      "package_id": "pkg-2",
+      "text": "Inner Line Permits to protected areas (Nubra, Turtuk, Pangong Tso) and environmental green tax"
+    },
+    {
+      "id": "inc-2-4",
+      "package_id": "pkg-2",
+      "text": "Dedicated mountain-certified SUV (Toyota Innova or Mahindra Xylo) for all transfers"
+    },
+    {
+      "id": "inc-2-5",
+      "package_id": "pkg-2",
+      "text": "Emergency oxygen cylinder inside the vehicle for altitude adaptation assistance"
+    },
+    {
+      "id": "inc-3-1",
+      "package_id": "pkg-3",
+      "text": "3 Nights in premium central-heating resort in Gulmarg"
+    },
+    {
+      "id": "inc-3-2",
+      "package_id": "pkg-3",
+      "text": "Mouth-watering buffet meals (MAP - Breakfast and Dinner)"
+    },
+    {
+      "id": "inc-3-3",
+      "package_id": "pkg-3",
+      "text": "Svenson model Snow skiing gear sets (ski boots, goggles, gloves, sticks) and 1 certified tutor"
+    },
+    {
+      "id": "inc-3-4",
+      "package_id": "pkg-3",
+      "text": "Transfers in premium snow-chains fitted Scorpio / Fortuner 4x4 vehicles"
+    },
+    {
+      "id": "inc-4-1",
+      "package_id": "pkg-4",
+      "text": "4 Nights in family executive rooms in premium Srinagar hotel"
+    },
+    {
+      "id": "inc-4-2",
+      "package_id": "pkg-4",
+      "text": "Daily Kashmiri traditional Kahwa, breakfast, and dinner"
+    },
+    {
+      "id": "inc-4-3",
+      "package_id": "pkg-4",
+      "text": "Srinagar airport drops and scenic transfers in private Innova vehicle"
+    },
+    {
+      "id": "inc-5-1",
+      "package_id": "pkg-5",
+      "text": "Yatra registration facilitation & authorized medical coordination assistance"
+    },
+    {
+      "id": "inc-5-2",
+      "package_id": "pkg-5",
+      "text": "2 Nights in Baltal category-A swiss camps + 2 Nights in Srinagar Luxury Houseboat"
+    },
+    {
+      "id": "inc-5-3",
+      "package_id": "pkg-5",
+      "text": "Safe transit transfers in designated security convoy-aligned tourist vehicles"
+    },
+    {
+      "id": "inc-6-1",
+      "package_id": "pkg-6",
+      "text": "1 Night lakeside Luxury Houseboat + 5 Nights premium honeymoon suite stays"
+    },
+    {
+      "id": "inc-6-2",
+      "package_id": "pkg-6",
+      "text": "Honeymoon special setup: local fruit basket, fresh rose petal bed art, and chocolate cake"
+    },
+    {
+      "id": "inc-6-3",
+      "package_id": "pkg-6",
+      "text": "Private sunset Shikara tour on Dal Lake with complementary candlelit lake dinner"
+    },
+    {
+      "id": "inc-6-4",
+      "package_id": "pkg-6",
+      "text": "Courier sedan with private couple-friendly chauffeur"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "exc-1-1",
+      "package_id": "pkg-1",
+      "text": "Airfare or train tickets to/from Srinagar"
+    },
+    {
+      "id": "exc-1-2",
+      "package_id": "pkg-1",
+      "text": "Gulmarg Gondola Ride tickets (must be booked in advance on JK Cable Car booking site)"
+    },
+    {
+      "id": "exc-1-3",
+      "package_id": "pkg-1",
+      "text": "Local commercial union taxi charges in Pahalgam (Aru/Betaab valley local car union policies)"
+    },
+    {
+      "id": "exc-1-4",
+      "package_id": "pkg-1",
+      "text": "Lunches, tips, camera fees, travel insurance, and personal expenses"
+    },
+    {
+      "id": "exc-2-1",
+      "package_id": "pkg-2",
+      "text": "Any flight tickets to Leh"
+    },
+    {
+      "id": "exc-2-2",
+      "package_id": "pkg-2",
+      "text": "Bactrian double-humped camel ride fees in Nubra valley sand dunes"
+    },
+    {
+      "id": "exc-2-3",
+      "package_id": "pkg-2",
+      "text": "Entrance tickets to monasteries, palaces, or museums"
+    },
+    {
+      "id": "exc-2-5",
+      "package_id": "pkg-2",
+      "text": "Personal medication, oxygen refills, or emergency medical evacuation charges"
+    },
+    {
+      "id": "exc-3-1",
+      "package_id": "pkg-3",
+      "text": "Gondola ticket phase 1 & 2 charges (~INR 740 & 950 per head)"
+    },
+    {
+      "id": "exc-3-2",
+      "package_id": "pkg-3",
+      "text": "Snowmobile rides or ATV rental fees"
+    },
+    {
+      "id": "exc-4-1",
+      "package_id": "pkg-4",
+      "text": "Horse/Pony rental fees in Sonmarg or Thajiwas trek"
+    },
+    {
+      "id": "exc-4-2",
+      "package_id": "pkg-4",
+      "text": "Lunches and mineral water bottles"
+    },
+    {
+      "id": "exc-5-1",
+      "package_id": "pkg-5",
+      "text": "Helicopter ticket prices (to be booked through government shrine board portal only)"
+    },
+    {
+      "id": "exc-5-2",
+      "package_id": "pkg-5",
+      "text": "Pony, Palki, or porter charges on Baltal-Cave hiking route"
+    },
+    {
+      "id": "exc-6-1",
+      "package_id": "pkg-6",
+      "text": "Pony horse feeds or local garden entry ticks"
+    },
+    {
+      "id": "exc-6-2",
+      "package_id": "pkg-6",
+      "text": "Professional couple photoshoot fees"
+    }
+  ],
+  "bookings": [],
+  "admin_settings": {
+    "email": "admin@outingobsession.com",
+    "password_hash": "admin_password_123",
+    "email_locked": true
+  },
+  "reset_tokens": []
+}
